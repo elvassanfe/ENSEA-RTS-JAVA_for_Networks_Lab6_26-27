@@ -74,6 +74,6 @@ public class SSLChatServer {
     }
 
     public static void main(String[] args) throws Exception {
-        new SSLChatServer(8443, "server.p12", "Assanfe").launch();
+        new SSLChatServer(8443, "server.p12", "password123").launch();
     }
 }
