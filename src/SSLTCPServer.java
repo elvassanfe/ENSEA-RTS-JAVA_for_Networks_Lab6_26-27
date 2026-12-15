@@ -68,7 +68,7 @@ public class SSLTCPServer {
     public static void main(String[] args) throws Exception {
         int port = (args.length > 0) ? Integer.parseInt(args[0]) : 8443;
         String keystore = (args.length > 1) ? args[1] : "server.p12";
-        String password = (args.length > 2) ? args[2] : "Assanfe";
+        String password = (args.length > 2) ? args[2] : "password123";
 
         new SSLTCPServer(port, keystore, password).launch();
     }
